@@ -1,0 +1,17 @@
+# Python cache dosyaları
+__pycache__/
+*.pyc
+
+# Proje içi geçici log ve test dökümanları
+src/regression_debug_log.txt
+src/*CodeContent.txt
+src/*ReplacementChunks.txt
+src/*_prev.py
+src/*_restored.py
+
+# Eğer kalibrasyon verisinin gitmesini istemiyorsan (isteğe bağlı)
+# calibration_data.json
+
+# İşletim sistemi kalıntıları
+.DS_Store
+Thumbs.db
